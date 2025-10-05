@@ -1,1 +1,21 @@
-
+{
+	"response": [
+		{
+			"maintainer": "AbdelmgeedAhmedElbanaa",
+			"oem": "Xiaomi",
+			"device": "Redmi Note 9 Pro",
+			"filename": "RisingOS_Revived-8.1.1-251005-1648-GAPPS-COMMUNITY-miatoll-ota.zip",
+			"download": "https://pixeldrain.com/u/3SrNDdET",
+			"timestamp": 1759682730,
+			"md5": "91454a65dfd14a786d44b917cf785038",
+			"sha256": "b4cbae54accdbabed4c9fc5f50f0a7f5bc2fbe67a490d7dd0bedcdd4a79734e1",
+			"size": 3244774532,
+			"version": "8.1.1-Arete",
+			"buildtype": "user",
+			"forum": "https://t.me/RisingMiatoll",
+			"recovery": "https://pixeldrain.com/api/file/3SrNDdET/info/zip/recovery.img",
+			"paypal": "",
+			"telegram": "https://t.me/RisingMiatoll"
+		}
+	]
+}
